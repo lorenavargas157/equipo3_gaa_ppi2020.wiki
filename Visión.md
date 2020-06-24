@@ -1,0 +1,1 @@
+Ofrecer una plataforma disponible para los usuarios, en donde puedan adquirir más conocimientos sobre este municipio para tener una mayor interacción con el turismo, así mismo, mostrar lugares, que deseen visitar y que les sera de gran provecho.
