@@ -1,4 +1,0 @@
-# LOOK UP GUATAPE
-## es un aplicativo móvil diseñado básicamente para ofrecer múltiples y diversas opciones de sitios y rincones a visitar de el municipio de Guatape
-##  alcance:es un aplicativo móvil, el cual permite asesorar a los usuarios sobre  los sitios turísticos, dando a conocer a conocer la información sobre el tiempo de desplazamiento del usuario de un sitio a otro y la ubicación en el mapa. el aplicativo se promociona mientras el usuario utiliza sus redes sociales, a través de breves historias sobre la visita a los destinos turísticos deseados.
-## también el aplicativo recomendara los lugares, restaurantes, museos, museo de las zonas a visitar y sera  de uso gratuito.
