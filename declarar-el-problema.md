@@ -1,1 +1,0 @@
-## el problema del aplicativo look up guatape, vendría siendo el poco conocimiento tanto en el aspecto turístico como cultural, los aplicativos o plataformas ya existentes relacionadas con el turismo, no presenta una información clara o completa. la consecuencia de esto equivale al poco aprovechamiento de los lugares hermosos de este municipio

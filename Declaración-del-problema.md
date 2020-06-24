@@ -1,0 +1,1 @@
+El problema de nuestro aplicativo web es el desconocimiento turístico y cultural, los aplicativos o plataformas ya existentes relacionadas con el turismo, no presenta una información clara o completa. la consecuencia de esto equivale al poco aprovechamiento de los lugares hermosos de este municipio.
