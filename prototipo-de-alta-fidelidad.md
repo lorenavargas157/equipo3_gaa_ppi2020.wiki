@@ -1,2 +1,1 @@
-
-[prototipo marvel](https://marvelapp.com/prototype/ef9ai77/screen/70699386/handoff)
+[prototipo en marvel](https://marvelapp.com/prototype/ef9ai77)
