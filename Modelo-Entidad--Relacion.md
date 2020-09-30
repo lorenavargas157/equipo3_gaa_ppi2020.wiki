@@ -1,1 +1,1 @@
-![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/ppi_look%20up%20guatape.jpeg)
+![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/Untitled%20Diagram-Page-1.jpg)![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/ppi_look%20up%20guatape.jpeg)
