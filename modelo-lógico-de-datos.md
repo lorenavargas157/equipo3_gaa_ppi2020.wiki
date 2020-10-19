@@ -1,0 +1,1 @@
+![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/ppi_look%20up%20guatape%20(1).jpeg)
