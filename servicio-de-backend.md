@@ -3,8 +3,8 @@
 ![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/usuario%20destino.jpg)
 ![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/destino.jpg)
 ![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/rutas.jpg)
-![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/destino%20hotel.jpg)
+![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/hotel.jpg)
 https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/hotel.jpg
 ![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/destino-restaurante.jpg)
-https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/restaurante.jpg
-https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/sitios%20de%20interes.jpg
+![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/restaurante.jpg)
+![](https://github.com/lorenavargas157/equipo3_gaa_ppi2020/blob/master/sitios%20de%20interes.jpg)
